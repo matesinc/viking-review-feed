@@ -489,7 +489,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1382_4338a77213-viking_26_camp_aw26_pdp_leglsy_1920x2442_13-square.jpg",
 "url": "https://vikingfootwear.com/en-NO/kids/winter-boots/expower-warm-gtx-2v-petrol",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/play-winter-jacket-thermal-50-26530": {
 "audience": "apparel",
@@ -1089,7 +1089,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2121_84c8996241-3-96430-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-NO/women/winter-shoes/jogger-high-hybrid-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/her-moment-low-gtx-dark-natural": {
 "audience": "women",

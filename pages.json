@@ -63,7 +63,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1049_d98061dbb9-5-93005-37-a-square.jpg",
 "url": "https://vikingfootwear.com/en-NO/women/rubber-boots/low-rubber-boots/norse-low-boot-olive",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/city-chelsea-fleece-wp-w-olive": {
 "audience": null,
@@ -291,7 +291,7 @@
 "audience": null,
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1364_73954419e5-3-54540-48-a-square.jpg",
 "url": "https://vikingfootwear.com/en-NO/outlet/shoes/equip-mid-wp-2v-grape",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/equip-warm-wp-1v-jr-blackgrey": {
 "audience": "kids",
@@ -1203,6 +1203,18 @@
 "audience": "apparel",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/934_81944b5aa2-50-23600-3737-a-square.jpg",
 "url": "https://vikingfootwear.com/en-NO/outlet/clothing/aery-light-down-jacket-olive",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/anaconda-4x4-low-wp-boa-cream": {
+"audience": "women",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1667_0bb91986e1-3-95645-66-a-square.jpg",
+"url": "https://vikingfootwear.com/en-NO/women/walking/anaconda-4x4-low-wp-boa-cream",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/jack-warm-gtx-1v-black-black": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1384_b0f60a494b-3-94105-2-a-square.jpg",
+"url": "https://vikingfootwear.com/en-NO/kids/winter-boots/jack-warm-gtx-1v-black-black",
 "in_stock": true
 }
 }

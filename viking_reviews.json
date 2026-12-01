@@ -306,6 +306,16 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -414,16 +424,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2122_5606ff29ed-viking_aw26_kenza_productimages_logo_30-square.jpg",
      "date": "16 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Sønnen min fikk de i tide til snøværet. kom hjem kjempe våt ettere skolen, men beina var fortsatt tørre.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Espo Reflex Warm GTX BOA",
-     "url": "vikingfootwear.com/p/espo-reflex-warm-gtx-boa-3-94100",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1383_3035fb7024-viking_26_camp_aw26_pdp_leglsy_1920x2442_11-square.jpg",
-     "date": "13 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -449,16 +449,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2120_ef280904b0-3-96425-90-a-square.jpg",
      "date": "26 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Anaconda 4x4 Low GTX BOA",
-     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
-     "date": "13 Nov 2026",
-     "country": ""
     },
     {
      "text": "Gode på foten, litt store i lengden.",
@@ -549,12 +539,32 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1457_e1e37fa477-1-45150-2-a-square.jpg",
      "date": "19 Oct 2026",
      "country": ""
+    },
+    {
+     "text": "Kjempe god sko og bruke nå opp et hakk i størrelse spesielt for min del da jeg er både bredfot og hjulbeint.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Norse Tall Boot",
+     "url": "vikingfootwear.com/p/norse-blackcharcoal-tall-boot",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1052_5e4126b311-5-93000-7702-a-square.jpg",
+     "date": "14 Oct 2026",
+     "country": ""
     }
    ]
   },
   "men": {
    "headline": "What customers say about men’s footwear",
    "reviews": [
+    {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
     {
      "text": "Perfekt, særlig i litt våt snø.",
      "rating": 5,
@@ -564,6 +574,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
      "date": "30 Nov 2026",
      "country": "Norway"
+    },
+    {
+     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Anaconda 4x4 Low GTX BOA",
+     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
+     "date": "13 Nov 2026",
+     "country": ""
     },
     {
      "text": "Kjøpte disse til sønnen, han var veldig fornøyd med støvlene.",
@@ -654,26 +674,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
      "date": "22 Oct 2026",
      "country": "Norway"
-    },
-    {
-     "text": "god varm og stødig å gå med",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Trophy Icefighter Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/trophy-icefighter-warm-unisex-blackgrey",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/917_eb6b198256-5-93960-203-a-square.jpg",
-     "date": "19 Oct 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Skikkelig behagelig på foten. Brukte dem på to lange jakt turer. Fjell og i skog.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Villrein Neo SC",
-     "url": "vikingfootwear.com/p/villrein-neo-sc-huntinggreen",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
-     "date": "14 Oct 2026",
-     "country": ""
     }
    ]
   },
@@ -826,6 +826,26 @@
      "country": "Norway"
     },
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -904,26 +924,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2110_a24c723571-viking_26_camp_aw26_pdp_leglsy_1920x2442_8-square.jpg",
      "date": "21 Nov 2026",
      "country": ""
-    },
-    {
-     "text": "Topp produkt til bra pris!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Toasty 2 Pack Wool Socks",
-     "url": "vikingfootwear.com/p/toasty-2-pack-wool-socks-blue",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1419_3a973ae498-50-24510-35-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Perfekt med glitter og virker varme.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Equip Glitter Warm WP Pull-on",
-     "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -931,6 +931,26 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -1028,26 +1048,6 @@
      "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
      "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Litt smal. Ellers helt super!! Ettåringen går utendørs på glatta som bare det!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Alv Barefoot Paw Warm WP 2V",
-     "url": "vikingfootwear.com/p/alv-barefoot-paw-warm-wp-2v-rust",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2105_bf9967f165-3-96300-63-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Gutten likte dem veldig godt",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Constrictor Warm SC WP 2V",
-     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_b910c7acbf-3-95010-2-a-square.jpg",
-     "date": "18 Nov 2026",
      "country": "Norway"
     }
    ]
@@ -1057,6 +1057,16 @@
   "kids": {
    "headline": "What customers say about kids’ footwear",
    "reviews": [
+    {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
+     "country": "Sweden"
+    },
     {
      "text": "Barnet älskar dessa stövlar.",
      "rating": 5,
@@ -1166,16 +1176,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/887_2e6485087f-3-53620-6250-a-square.jpg",
      "date": "6 Oct 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "Väldigt bra stövlar! Köper nya varje år och de funkar både höst vinter och vår",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Ultra Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/ultra-warm-blackgrey-thermo-boot",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_fbb01e2e0b-5-25100-203-a-square.jpg",
-     "date": "29 Sep 2026",
-     "country": "Sweden"
     }
    ]
   },
@@ -1243,16 +1243,6 @@
      "country": "Sweden"
     },
     {
-     "text": "Mycket sköna och bra skor. Det här är andra paret av samma modell.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Anaconda 4x4 Low GTX BOA",
-     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
-     "date": "21 Aug 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Mycket bekväm! Verkar vara bra kvalitet också.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -1306,6 +1296,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/354_e9463de0c6-1-46000-71-a-square.jpg",
      "date": "22 Aug 2026",
      "country": "Sweden"
+    },
+    {
+     "text": "Mycket sköna och bra skor. Det här är andra paret av samma modell.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Anaconda 4x4 Low GTX BOA",
+     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
+     "date": "21 Aug 2026",
+     "country": "Sweden"
     }
    ]
   },
@@ -1313,24 +1313,14 @@
    "headline": "What customers say about our clothing",
    "reviews": [
     {
-     "text": "Love the design and fit is right",
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Kenza X Viking Playsuit",
-     "url": "vikingfootwear.com/p/kenza-x-viking-playsuit-dark-brown",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2142_9394e5a51e-viking_aw26_kenza_productimages_logo_11-square.jpg",
-     "date": "29 Oct 2026",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "such a good hat and a good price",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Kenza X Viking Beanie",
-     "url": "vikingfootwear.com/p/kenza-x-viking-beanie-mustard",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2144_934a6eec56-viking_aw26_kenza_campaignimages_logo_2-square.jpg",
-     "date": "13 Oct 2026",
-     "country": ""
     }
    ]
   },
@@ -1365,6 +1355,26 @@
      "url": "vikingfootwear.com/p/game-mid-gtx-2v-antiquerose",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1465_5f7b57880d-3-55025-53-a-square.jpg",
      "date": "14 Sep 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
      "country": "Sweden"
     },
     {
@@ -1436,32 +1446,32 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2108_6ee105ae0f-viking_aw26_studio-apparel_pdp_4-square.jpg",
      "date": "5 Nov 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "Jag beställde en storlek större än vad jag brukar och det passade bra!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Her Serene SO Tall Warm WP",
-     "url": "vikingfootwear.com/p/her-serene-so-tall-warm-wp-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2119_a3735bcd21-viking_aw26_campaign_hercollectionwinter_website_plp_1950x2442_14-square.jpg",
-     "date": "2 Nov 2026",
-     "country": "Sweden"
-    },
-    {
-     "text": "Fantastisk sko som vi köper varje vinter.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Frost Fighter Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/frost-fighter-warm-blackgrey-thermo-boot",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/734_e21b6263a4-5-91130-9331-e-square.jpg",
-     "date": "30 Oct 2026",
-     "country": "Sweden"
     }
    ]
   },
   "all": {
    "headline": "What customers say",
    "reviews": [
+    {
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
+     "country": "Sweden"
+    },
     {
      "text": "Barnet älskar dessa stövlar.",
      "rating": 5,
@@ -1560,26 +1570,6 @@
      "url": "vikingfootwear.com/p/spaceship-warm-sc-wp-black",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2108_6ee105ae0f-viking_aw26_studio-apparel_pdp_4-square.jpg",
      "date": "30 Oct 2026",
-     "country": "Sweden"
-    },
-    {
-     "text": "Har ej hunnit ha dem ute, men de känns sköna",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Stride Mid Spike Warm BOA WP W",
-     "url": "vikingfootwear.com/p/stride-mid-spike-warm-boa-wp-w-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1675_48377aba1b-3-95705-2-a-square.jpg",
-     "date": "23 Oct 2026",
-     "country": "Sweden"
-    },
-    {
-     "text": "En stövel som lever upp till vad som lovas.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Equip Warm WP 1V",
-     "url": "vikingfootwear.com/p/equip-warm-wp-1v-jr-blackgrey",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/905_a8838ed373-3-93600-203-a-square.jpg",
-     "date": "22 Oct 2026",
      "country": "Sweden"
     }
    ]
@@ -3840,6 +3830,16 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
+     "country": "Sweden"
+    },
+    {
      "text": "Barnet älskar dessa stövlar.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -3948,16 +3948,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/887_2e6485087f-3-53620-6250-a-square.jpg",
      "date": "6 Oct 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "Väldigt bra stövlar! Köper nya varje år och de funkar både höst vinter och vår",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Ultra Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/ultra-warm-blackgrey-thermo-boot",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_fbb01e2e0b-5-25100-203-a-square.jpg",
-     "date": "29 Sep 2026",
-     "country": "Sweden"
     }
    ]
   },
@@ -4025,16 +4015,6 @@
      "country": "Sweden"
     },
     {
-     "text": "Mycket sköna och bra skor. Det här är andra paret av samma modell.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Anaconda 4x4 Low GTX BOA",
-     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
-     "date": "21 Aug 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Mycket bekväm! Verkar vara bra kvalitet också.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -4088,6 +4068,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/354_e9463de0c6-1-46000-71-a-square.jpg",
      "date": "22 Aug 2026",
      "country": "Sweden"
+    },
+    {
+     "text": "Mycket sköna och bra skor. Det här är andra paret av samma modell.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Anaconda 4x4 Low GTX BOA",
+     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
+     "date": "21 Aug 2026",
+     "country": "Sweden"
     }
    ]
   },
@@ -4095,24 +4085,14 @@
    "headline": "What customers say about our clothing",
    "reviews": [
     {
-     "text": "Love the design and fit is right",
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Kenza X Viking Playsuit",
-     "url": "vikingfootwear.com/p/kenza-x-viking-playsuit-dark-brown",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2142_9394e5a51e-viking_aw26_kenza_productimages_logo_11-square.jpg",
-     "date": "29 Oct 2026",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "such a good hat and a good price",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Kenza X Viking Beanie",
-     "url": "vikingfootwear.com/p/kenza-x-viking-beanie-mustard",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2144_934a6eec56-viking_aw26_kenza_campaignimages_logo_2-square.jpg",
-     "date": "13 Oct 2026",
-     "country": ""
     }
    ]
   },
@@ -4147,6 +4127,26 @@
      "url": "vikingfootwear.com/p/game-mid-gtx-2v-antiquerose",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1465_5f7b57880d-3-55025-53-a-square.jpg",
      "date": "14 Sep 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
      "country": "Sweden"
     },
     {
@@ -4218,32 +4218,32 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2108_6ee105ae0f-viking_aw26_studio-apparel_pdp_4-square.jpg",
      "date": "5 Nov 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "Jag beställde en storlek större än vad jag brukar och det passade bra!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Her Serene SO Tall Warm WP",
-     "url": "vikingfootwear.com/p/her-serene-so-tall-warm-wp-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2119_a3735bcd21-viking_aw26_campaign_hercollectionwinter_website_plp_1950x2442_14-square.jpg",
-     "date": "2 Nov 2026",
-     "country": "Sweden"
-    },
-    {
-     "text": "Fantastisk sko som vi köper varje vinter.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Frost Fighter Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/frost-fighter-warm-blackgrey-thermo-boot",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/734_e21b6263a4-5-91130-9331-e-square.jpg",
-     "date": "30 Oct 2026",
-     "country": "Sweden"
     }
    ]
   },
   "all": {
    "headline": "What customers say",
    "reviews": [
+    {
+     "text": "Otroligt fin kvalitet och passform! Har ingenting negativt att säga till om.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Kenza X Viking Winter Pants",
+     "url": "vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Lätta att ta på och av. Inte tunga.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-cream",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
+     "date": "30 Nov 2026",
+     "country": "Sweden"
+    },
     {
      "text": "Barnet älskar dessa stövlar.",
      "rating": 5,
@@ -4343,26 +4343,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2108_6ee105ae0f-viking_aw26_studio-apparel_pdp_4-square.jpg",
      "date": "30 Oct 2026",
      "country": "Sweden"
-    },
-    {
-     "text": "Har ej hunnit ha dem ute, men de känns sköna",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Stride Mid Spike Warm BOA WP W",
-     "url": "vikingfootwear.com/p/stride-mid-spike-warm-boa-wp-w-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1675_48377aba1b-3-95705-2-a-square.jpg",
-     "date": "23 Oct 2026",
-     "country": "Sweden"
-    },
-    {
-     "text": "En stövel som lever upp till vad som lovas.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Equip Warm WP 1V",
-     "url": "vikingfootwear.com/p/equip-warm-wp-1v-jr-blackgrey",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/905_a8838ed373-3-93600-203-a-square.jpg",
-     "date": "22 Oct 2026",
-     "country": "Sweden"
     }
    ]
   }
@@ -4371,6 +4351,16 @@
   "kids": {
    "headline": "What customers say about kids’ footwear",
    "reviews": [
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
     {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
@@ -4480,16 +4470,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2122_5606ff29ed-viking_aw26_kenza_productimages_logo_30-square.jpg",
      "date": "16 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Sønnen min fikk de i tide til snøværet. kom hjem kjempe våt ettere skolen, men beina var fortsatt tørre.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Espo Reflex Warm GTX BOA",
-     "url": "vikingfootwear.com/p/espo-reflex-warm-gtx-boa-3-94100",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1383_3035fb7024-viking_26_camp_aw26_pdp_leglsy_1920x2442_11-square.jpg",
-     "date": "13 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -4515,16 +4495,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2120_ef280904b0-3-96425-90-a-square.jpg",
      "date": "26 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Anaconda 4x4 Low GTX BOA",
-     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
-     "date": "13 Nov 2026",
-     "country": ""
     },
     {
      "text": "Gode på foten, litt store i lengden.",
@@ -4615,12 +4585,32 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1457_e1e37fa477-1-45150-2-a-square.jpg",
      "date": "19 Oct 2026",
      "country": ""
+    },
+    {
+     "text": "Kjempe god sko og bruke nå opp et hakk i størrelse spesielt for min del da jeg er både bredfot og hjulbeint.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Norse Tall Boot",
+     "url": "vikingfootwear.com/p/norse-blackcharcoal-tall-boot",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1052_5e4126b311-5-93000-7702-a-square.jpg",
+     "date": "14 Oct 2026",
+     "country": ""
     }
    ]
   },
   "men": {
    "headline": "What customers say about men’s footwear",
    "reviews": [
+    {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
     {
      "text": "Perfekt, særlig i litt våt snø.",
      "rating": 5,
@@ -4630,6 +4620,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
      "date": "30 Nov 2026",
      "country": "Norway"
+    },
+    {
+     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Anaconda 4x4 Low GTX BOA",
+     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
+     "date": "13 Nov 2026",
+     "country": ""
     },
     {
      "text": "Kjøpte disse til sønnen, han var veldig fornøyd med støvlene.",
@@ -4720,26 +4720,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
      "date": "22 Oct 2026",
      "country": "Norway"
-    },
-    {
-     "text": "god varm og stødig å gå med",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Trophy Icefighter Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/trophy-icefighter-warm-unisex-blackgrey",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/917_eb6b198256-5-93960-203-a-square.jpg",
-     "date": "19 Oct 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Skikkelig behagelig på foten. Brukte dem på to lange jakt turer. Fjell og i skog.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Villrein Neo SC",
-     "url": "vikingfootwear.com/p/villrein-neo-sc-huntinggreen",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
-     "date": "14 Oct 2026",
-     "country": ""
     }
    ]
   },
@@ -4892,6 +4872,26 @@
      "country": "Norway"
     },
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -4970,26 +4970,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2110_a24c723571-viking_26_camp_aw26_pdp_leglsy_1920x2442_8-square.jpg",
      "date": "21 Nov 2026",
      "country": ""
-    },
-    {
-     "text": "Topp produkt til bra pris!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Toasty 2 Pack Wool Socks",
-     "url": "vikingfootwear.com/p/toasty-2-pack-wool-socks-blue",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1419_3a973ae498-50-24510-35-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Perfekt med glitter og virker varme.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Equip Glitter Warm WP Pull-on",
-     "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -4997,6 +4977,26 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -5094,26 +5094,6 @@
      "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
      "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Litt smal. Ellers helt super!! Ettåringen går utendørs på glatta som bare det!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Alv Barefoot Paw Warm WP 2V",
-     "url": "vikingfootwear.com/p/alv-barefoot-paw-warm-wp-2v-rust",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2105_bf9967f165-3-96300-63-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Gutten likte dem veldig godt",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Constrictor Warm SC WP 2V",
-     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_b910c7acbf-3-95010-2-a-square.jpg",
-     "date": "18 Nov 2026",
      "country": "Norway"
     }
    ]
@@ -5124,6 +5104,16 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -5232,16 +5222,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2122_5606ff29ed-viking_aw26_kenza_productimages_logo_30-square.jpg",
      "date": "16 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Sønnen min fikk de i tide til snøværet. kom hjem kjempe våt ettere skolen, men beina var fortsatt tørre.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Espo Reflex Warm GTX BOA",
-     "url": "vikingfootwear.com/p/espo-reflex-warm-gtx-boa-3-94100",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1383_3035fb7024-viking_26_camp_aw26_pdp_leglsy_1920x2442_11-square.jpg",
-     "date": "13 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -5267,16 +5247,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2120_ef280904b0-3-96425-90-a-square.jpg",
      "date": "26 Nov 2026",
      "country": "Norway"
-    },
-    {
-     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Anaconda 4x4 Low GTX BOA",
-     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
-     "date": "13 Nov 2026",
-     "country": ""
     },
     {
      "text": "Gode på foten, litt store i lengden.",
@@ -5367,12 +5337,32 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1457_e1e37fa477-1-45150-2-a-square.jpg",
      "date": "19 Oct 2026",
      "country": ""
+    },
+    {
+     "text": "Kjempe god sko og bruke nå opp et hakk i størrelse spesielt for min del da jeg er både bredfot og hjulbeint.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Norse Tall Boot",
+     "url": "vikingfootwear.com/p/norse-blackcharcoal-tall-boot",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1052_5e4126b311-5-93000-7702-a-square.jpg",
+     "date": "14 Oct 2026",
+     "country": ""
     }
    ]
   },
   "men": {
    "headline": "What customers say about men’s footwear",
    "reviews": [
+    {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
     {
      "text": "Perfekt, særlig i litt våt snø.",
      "rating": 5,
@@ -5382,6 +5372,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
      "date": "30 Nov 2026",
      "country": "Norway"
+    },
+    {
+     "text": "Veldig gode sko i goretex med BOA lås. Praktisk for barn og unge som bare vil bruke joggesko i verdens våteste by.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Anaconda 4x4 Low GTX BOA",
+     "url": "vikingfootwear.com/p/anaconda-4x4-low-gtx-boa-unisex-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1377_1f1cdfd91d-3-55200-231-a-square.jpg",
+     "date": "13 Nov 2026",
+     "country": ""
     },
     {
      "text": "Kjøpte disse til sønnen, han var veldig fornøyd med støvlene.",
@@ -5472,26 +5472,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
      "date": "22 Oct 2026",
      "country": "Norway"
-    },
-    {
-     "text": "god varm og stødig å gå med",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Trophy Icefighter Warm Thermo Boot",
-     "url": "vikingfootwear.com/p/trophy-icefighter-warm-unisex-blackgrey",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/917_eb6b198256-5-93960-203-a-square.jpg",
-     "date": "19 Oct 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Skikkelig behagelig på foten. Brukte dem på to lange jakt turer. Fjell og i skog.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Villrein Neo SC",
-     "url": "vikingfootwear.com/p/villrein-neo-sc-huntinggreen",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
-     "date": "14 Oct 2026",
-     "country": ""
     }
    ]
   },
@@ -5644,6 +5624,26 @@
      "country": "Norway"
     },
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -5722,26 +5722,6 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2110_a24c723571-viking_26_camp_aw26_pdp_leglsy_1920x2442_8-square.jpg",
      "date": "21 Nov 2026",
      "country": ""
-    },
-    {
-     "text": "Topp produkt til bra pris!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Toasty 2 Pack Wool Socks",
-     "url": "vikingfootwear.com/p/toasty-2-pack-wool-socks-blue",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1419_3a973ae498-50-24510-35-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Perfekt med glitter og virker varme.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Equip Glitter Warm WP Pull-on",
-     "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
     }
    ]
   },
@@ -5749,6 +5729,26 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Bruker str 39/40, kjøpte str 39. Så at noen har meldt om trang passform men det synes ikke jeg i det hele tatt.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Trophy Icefighter Mid Warm Thermo Boot",
+     "url": "vikingfootwear.com/p/trophy-icefighter-mid-warm-unisex-blackgrey",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/918_e9329f76a7-5-93965-203-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
+     "text": "Ungen er fornøyd! Kjekt med borrelås i store størrelser også. Målene i størrelsetabellen stemmer bra.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Espo Warm GTX 2V",
+     "url": "vikingfootwear.com/p/espo-warm-gtx-2v-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1651_6f26fdcabd-3-95100-2-a-square.jpg",
+     "date": "1 Dec 2026",
+     "country": "Norway"
+    },
+    {
      "text": "Fits well. Warm and comfortable outdoors",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -5846,26 +5846,6 @@
      "url": "vikingfootwear.com/p/equip-glitter-warm-wp-pull-on-pink",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1661_40a442dca8-viking_26_camp_aw26_pdp_leglsy_1920x2442_10-square.jpg",
      "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Litt smal. Ellers helt super!! Ettåringen går utendørs på glatta som bare det!",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Alv Barefoot Paw Warm WP 2V",
-     "url": "vikingfootwear.com/p/alv-barefoot-paw-warm-wp-2v-rust",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2105_bf9967f165-3-96300-63-a-square.jpg",
-     "date": "19 Nov 2026",
-     "country": "Norway"
-    },
-    {
-     "text": "Gutten likte dem veldig godt",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Constrictor Warm SC WP 2V",
-     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_b910c7acbf-3-95010-2-a-square.jpg",
-     "date": "18 Nov 2026",
      "country": "Norway"
     }
    ]

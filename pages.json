@@ -9,7 +9,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/track-warm-wp-2v-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/arctic-20-unisex-blackdark-grey-thermo-boot": {
 "audience": "men",
@@ -112,7 +112,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/600_6fd8a36758-1-36600-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/foxy-warm-black-rubber-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/equip-mid-wp-boa-olive": {
 "audience": "kids",
@@ -291,7 +291,7 @@
 "audience": null,
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1364_73954419e5-3-54540-48-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/outlet/shoes/equip-mid-wp-2v-grape",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/equip-warm-wp-1v-jr-blackgrey": {
 "audience": "kids",

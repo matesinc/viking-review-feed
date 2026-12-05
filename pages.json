@@ -15,7 +15,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/arctic-20-unisex-blackdark-grey-thermo-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/ultra-warm-blackgrey-thermo-boot": {
 "audience": "kids",
@@ -345,7 +345,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1049_5913877e35-5-93005-4202-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/winter-shoes/norse-dark-naturalblack-low-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/frost-fighter-warm-dark-pink-thermo-boot": {
 "audience": "kids",
@@ -441,7 +441,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2108_74a7ba5121-viking_aw26_studio-apparel_pdp_19-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/spaceship-warm-sc-wp-plum",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/spaceship-warm-sc-wp-grey": {
 "audience": "kids",
@@ -1197,7 +1197,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2117_4f83335c33-viking_26_hercollection_productimages_wtag_11-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/winter-shoes/her-serene-high-warm-wp-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/aery-light-down-jacket-olive": {
 "audience": "apparel",
@@ -1221,6 +1221,36 @@
 "audience": "apparel",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2139_f2c79bbbbc-viking_aw26_kenza_productimages_logo_8-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/clothing/kenza-x-viking-winter-pants-antiquerose",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/expower-insulated-sc-playsuit-black": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2125_e4cb5f9b9e-viking_26_digital_b2c_pdp_ispo-awards_expower-insulated-sc-playsuit_1-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/clothing/coveralls/winter-playsuits/expower-insulated-sc-playsuit-black",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/playtime-fleece-pants-midlayer-olive-olive": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1524_90ae418031-50-25090-37-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/clothing/playtime-fleece-pants-midlayer-olive-olive",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/extreme-warm-navydark-red-thermo-boot": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/740_e717962999-5-75450-552-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/thermo-boots/extreme-warm-navydark-red-thermo-boot",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/epic-warm-gtx-black-red": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1652_13ed12563a-3-95110-210-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/epic-warm-gtx-black-red",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/touring-3-unisex-black-rubber-boot": {
+"audience": "men",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/359_b76b66d0c3-1-47500-2-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/men/hunting-boots/touring-3-unisex-black-rubber-boot",
 "in_stock": true
 }
 }

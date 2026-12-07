@@ -91,7 +91,7 @@
 },
 "https://vikingfootwear.com/p/villrein-neo-sc-huntinggreen": {
 "audience": "men",
-"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_355ce56d43-1-43430-24-c-square.jpg",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_ddebf45493-viking-17-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/rubber-boots/warm-lined-rubber-boots/villrein-neo-sc-huntinggreen",
 "in_stock": true
 },
@@ -1251,6 +1251,30 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/359_b76b66d0c3-1-47500-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/hunting-boots/touring-3-unisex-black-rubber-boot",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/equip-defence-warm-wp-2v-huntinggreenolive": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1389_52eefca767-3-94400-2437-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/the-kenza-collection/the-viking-kenza-collection/equip-defence-warm-wp-2v-huntinggreenolive",
+"in_stock": false
+},
+"https://vikingfootwear.com/p/ultra-warm-grapegrey-thermo-boot": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_86d9642761-5-25100-4803-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/ultra-warm-grapegrey-thermo-boot",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/toasty-winter-thermal-overall-petrol": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2126_d457ea4545-toasty-playsuit_50-26515-55_play_50-25545-5_3-1-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/clothing/coveralls/winter-playsuits/toasty-winter-thermal-overall-petrol",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/slide-warm-wp-2v-plum-pearlgrey": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2273_d325ec2db4-3-96030-6295-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/slide-warm-wp-2v-plum-pearlgrey",
 "in_stock": true
 }
 }

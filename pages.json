@@ -112,7 +112,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/600_6fd8a36758-1-36600-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/foxy-warm-black-rubber-boot",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/equip-mid-wp-boa-olive": {
 "audience": "kids",
@@ -879,7 +879,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2111_4129658ac9-3-96360-8-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/snowcord-warm-wp-brown",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/fleek-hybrid-warm-wp-black": {
 "audience": "kids",
@@ -1275,6 +1275,24 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2273_d325ec2db4-3-96030-6295-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/slide-warm-wp-2v-plum-pearlgrey",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/play-wool-rib-beanie-olive": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1683_eb864bdc73-50-25545-37-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/clothing/beanies/play-wool-rib-beanie-olive",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/toasty-wool-rib-neck-navy": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2156_1ff422ca10-50-26600-5-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/clothing/toasty-wool-rib-neck-navy",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/equip-warm-wp-2v-blackgrey": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1390_b60a4bb367-3-94415-203-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/equip-warm-wp-2v-blackgrey",
 "in_stock": true
 }
 }

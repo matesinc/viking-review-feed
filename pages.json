@@ -218,7 +218,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_8e552b7b01-3-95115-66-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/constrictor-warm-sc-wp-1v-sl-cream",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/expower-mid-gtx-2v-black": {
 "audience": "kids",
@@ -315,7 +315,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_c3e2b437cb-5-25100-4-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/thermo-boots/ultra-warm-green",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/motion-low-gtx-w-cream-brown": {
 "audience": "women",
@@ -459,7 +459,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2119_d6ea2d0d80-viking_26_hercollection_productimages_wtag_14-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/winter-shoes/her-serene-so-tall-warm-wp-dark-natural",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/expower-warm-gtx-2v-olive": {
 "audience": "kids",
@@ -579,7 +579,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_617b88d77a-viking_26_camp_aw26_pdp_leglsy_1920x2442_5-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/constrictor-warm-sc-wp-1v-sl-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/beito-warm-gtx-2v-black-black": {
 "audience": "kids",
@@ -633,7 +633,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_c342f3a9cd-3-94705-503-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/beito-warm-gtx-2v-navygrey-navygrey",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/frost-fighter-warm-blackgrey-thermo-boot": {
 "audience": "kids",
@@ -729,7 +729,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1409_8be8a6e7b9-3-94720-9237-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/gore-tex-kids-shoes/fleek-warm-gtx-zip-pineolive",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/track-mid-wp-2v-plum": {
 "audience": "kids",
@@ -771,7 +771,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2113_0349cb4004-3-96370-5-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/fleek-snow-warm-wp-navy",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/kenza-x-viking-rubber-warm-cement": {
 "audience": "kids",
@@ -789,7 +789,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2100_f775aa7ec2-3-96000-5-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/moon-warm-sc-gtx-2v-navy",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/aspen-barefoot-mid-wp-2v-black": {
 "audience": "kids",
@@ -861,7 +861,7 @@
 "audience": "apparel",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2131_322539212a-50-26540-62-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/clothing/mittens/expower-insulated-mittens-plumpurple",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/rowan-barefoot-warm-wp-2v-navy": {
 "audience": "kids",
@@ -885,7 +885,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2114_6678d50900-3-96375-259-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/fleek-hybrid-warm-wp-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/espo-reflex-warm-gtx-boa-olive": {
 "audience": "kids",
@@ -1071,7 +1071,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2119_a3735bcd21-viking_aw26_campaign_hercollectionwinter_website_plp_1950x2442_14-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/her-serene-so-tall-warm-wp-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/bergen-rubber-boot-black": {
 "audience": "men",
@@ -1137,7 +1137,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_b910c7acbf-3-95010-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/constrictor-warm-sc-wp-2v-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/equip-warm-wp-zip-dark-natural": {
 "audience": "kids",
@@ -1161,7 +1161,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2110_a24c723571-viking_26_camp_aw26_pdp_leglsy_1920x2442_8-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/constrictor-warm-sc-wp-boa-black",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/city-explorer-mid-fleece-wp-m-cement": {
 "audience": null,
@@ -1179,7 +1179,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1409_3f43511423-3-94720-202-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/fleek-warm-gtx-zip-blackblack",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/play-reflex-warm-gtx-2v-pinklight-pink": {
 "audience": "kids",
@@ -1263,7 +1263,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_86d9642761-5-25100-4803-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/ultra-warm-grapegrey-thermo-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/toasty-winter-thermal-overall-petrol": {
 "audience": "apparel",
@@ -1275,7 +1275,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2273_d325ec2db4-3-96030-6295-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/slide-warm-wp-2v-plum-pearlgrey",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/play-wool-rib-beanie-olive": {
 "audience": "apparel",
@@ -1293,6 +1293,12 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1390_b60a4bb367-3-94415-203-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/equip-warm-wp-2v-blackgrey",
+"in_stock": false
+},
+"https://vikingfootwear.com/p/constrictor-warm-sc-gtx-boa-cement": {
+"audience": "women",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2104_7c7224123a-3-96200-73-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/women/winter-shoes/constrictor-warm-sc-gtx-boa-cement",
 "in_stock": true
 }
 }

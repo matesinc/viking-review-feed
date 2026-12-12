@@ -88,7 +88,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_ddebf45493-viking-17-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/rubber-boots/warm-lined-rubber-boots/villrein-neo-sc-huntinggreen",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/fun-mid-gtx-1v-3-56030": null,
 "https://vikingfootwear.com/p/chukka-mid-hybrid-taupe": {
@@ -847,12 +847,7 @@
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/stride-mid-spike-warm-boa-wp-m-black",
 "in_stock": false
 },
-"https://vikingfootwear.com/p/expower-insulated-mittens-plumpurple": {
-"audience": "apparel",
-"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2131_322539212a-50-26540-62-a-square.jpg",
-"url": "https://vikingfootwear.com/en-DE/kids/clothing/mittens/expower-insulated-mittens-plumpurple",
-"in_stock": false
-},
+"https://vikingfootwear.com/p/expower-insulated-mittens-plumpurple": null,
 "https://vikingfootwear.com/p/rowan-barefoot-warm-wp-2v-navy": {
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2107_9494cb2f75-3-96325-5-a-square.jpg",
@@ -1226,7 +1221,12 @@
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/thermo-boots/extreme-warm-navydark-red-thermo-boot",
 "in_stock": false
 },
-"https://vikingfootwear.com/p/epic-warm-gtx-black-red": null,
+"https://vikingfootwear.com/p/epic-warm-gtx-black-red": {
+"audience": "kids",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1652_13ed12563a-3-95110-210-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/epic-warm-gtx-black-red",
+"in_stock": true
+},
 "https://vikingfootwear.com/p/touring-3-unisex-black-rubber-boot": {
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/359_b76b66d0c3-1-47500-2-a-square.jpg",

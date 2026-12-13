@@ -47,7 +47,12 @@
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/rubber-boots/warm-lined-rubber-boots/splash-print-warm-peach-multi",
 "in_stock": true
 },
-"https://vikingfootwear.com/p/viking-hunter-gtx-unisex-dark-brown-hunting-boot": null,
+"https://vikingfootwear.com/p/viking-hunter-gtx-unisex-dark-brown-hunting-boot": {
+"audience": "men",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1441_eb74a75358-3-55950-18-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/men/hunting-boots/viking-hunter-gtx-unisex-dark-brown-hunting-boot",
+"in_stock": true
+},
 "https://vikingfootwear.com/p/claw-warm-dark-green": {
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2123_e414216808-viking_26_camp_aw26_pdp_leglsy_1920x2442_-square.jpg",
@@ -88,7 +93,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1626_ddebf45493-viking-17-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/rubber-boots/warm-lined-rubber-boots/villrein-neo-sc-huntinggreen",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/fun-mid-gtx-1v-3-56030": null,
 "https://vikingfootwear.com/p/chukka-mid-hybrid-taupe": {
@@ -226,7 +231,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/836_8b0f51fc41-1-43410-24-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/hunting-boots/trophy-mid-unisex-huntinggreen-hunting-boot",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/stride-mid-warm-gtx-w-black": {
 "audience": "women",

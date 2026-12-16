@@ -15,7 +15,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/arctic-20-unisex-blackdark-grey-thermo-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/ultra-warm-blackgrey-thermo-boot": {
 "audience": "kids",
@@ -112,7 +112,7 @@
 "audience": "women",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/600_6fd8a36758-1-36600-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/women/foxy-warm-black-rubber-boot",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/equip-mid-wp-boa-olive": {
 "audience": "kids",
@@ -1342,5 +1342,11 @@
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1393_c1e04790df-3-94515-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/equip-warm-wp-sl-jr-black",
 "in_stock": false
+},
+"https://vikingfootwear.com/p/expower-warm-gtx-pull-on-pink": {
+"audience": null,
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1649_12308513b4-3-95005-9-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/outlet/shoes/expower-warm-gtx-pull-on-pink",
+"in_stock": true
 }
 }

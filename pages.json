@@ -15,7 +15,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/738_b2c0ae7b47-5-44000-291-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/arctic-20-unisex-blackdark-grey-thermo-boot",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/ultra-warm-blackgrey-thermo-boot": {
 "audience": "kids",
@@ -297,7 +297,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/905_a8838ed373-3-93600-203-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/equip-warm-wp-1v-jr-blackgrey",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/play-wool-thermo-socks-pink": {
 "audience": "apparel",
@@ -309,7 +309,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1382_e16c2e8ce4-3-94020-39-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/expower-warm-gtx-2v-dark-pink",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/ultra-warm-green": {
 "audience": "kids",
@@ -338,7 +338,7 @@
 "https://vikingfootwear.com/p/track-mid-wp-sl-black": {
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1620_b109e992ce-3-55600-2-a-square.jpg",
-"url": "https://vikingfootwear.com/en-DE/kids/the-kenza-collection/the-viking-kenza-collection/track-mid-wp-sl-black",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/mid-season-shoes/track-mid-wp-sl-black",
 "in_stock": true
 },
 "https://vikingfootwear.com/p/norse-dark-naturalblack-low-boot": {
@@ -398,7 +398,7 @@
 "https://vikingfootwear.com/p/quickgo-mid-wp-plum": {
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2089_952281279c-viking_26_ea26_homepagebanner_1080x1350_13-square.jpg",
-"url": "https://vikingfootwear.com/en-DE/kids/the-kenza-collection/the-viking-kenza-collection/quickgo-mid-wp-plum",
+"url": "https://vikingfootwear.com/en-DE/kids/footwear/mid-season-shoes/quickgo-mid-wp-plum",
 "in_stock": false
 },
 "https://vikingfootwear.com/p/alv-indie-print-light-pink": {
@@ -807,7 +807,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/constrictor-warm-sc-wp-1v-sl-olive",
-"in_stock": true
+"in_stock": false
 },
 "https://vikingfootwear.com/p/ultra-warm-yellow": {
 "audience": "kids",
@@ -1347,6 +1347,12 @@
 "audience": null,
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1649_12308513b4-3-95005-9-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/outlet/shoes/expower-warm-gtx-pull-on-pink",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/bath-poncho-sand": {
+"audience": "apparel",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2085_4b769d9082-kenza-x-viking-bath-poncho-50-26180-60_2-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/outlet/clothing/bath-poncho-sand",
 "in_stock": true
 }
 }

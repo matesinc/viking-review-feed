@@ -9,7 +9,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/track-warm-wp-2v-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/arctic-20-unisex-blackdark-grey-thermo-boot": {
 "audience": "men",
@@ -693,7 +693,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2101_ad9246d9a3-viking_26_camp_aw26_pdp_leglsy_1920x2442_29-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/toasty-glitter-warm-gtx-zip-beige",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/equip-warm-wp-2v-olive": {
 "audience": "kids",
@@ -789,7 +789,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2100_f775aa7ec2-3-96000-5-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/moon-warm-sc-gtx-2v-navy",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/aspen-barefoot-mid-wp-2v-black": {
 "audience": "kids",
@@ -855,7 +855,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1674_6e7451c888-3-95700-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/stride-mid-spike-warm-boa-wp-m-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/expower-insulated-mittens-plumpurple": {
 "audience": "apparel",
@@ -1185,7 +1185,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1379_e05682b586-3-94000-998-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/play-reflex-warm-gtx-2v-pinklight-pink",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/eagle-warm-gtx-1v-black-black": {
 "audience": "kids",
@@ -1341,7 +1341,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1393_c1e04790df-3-94515-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/equip-warm-wp-sl-jr-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/expower-warm-gtx-pull-on-pink": {
 "audience": null,

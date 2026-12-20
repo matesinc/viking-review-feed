@@ -429,7 +429,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1652_ca4a2c6059-3-95110-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/epic-warm-gtx-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/expower-warm-gtx-2v-black": {
 "audience": "kids",
@@ -477,7 +477,7 @@
 "audience": "men",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/661_b74be71b08-3-88200-246-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/men/wintershoes/constrictor-3-high-wp-boa-blacksilver-hiking",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/extreme-warm-huntinggreenkhaki-thermo-boot": {
 "audience": "kids",
@@ -585,7 +585,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/the-kenza-collection/the-viking-kenza-collection/beito-warm-gtx-2v-black-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/soft-baselayer-merino-pants-navy-50-25570": {
 "audience": "apparel",
@@ -633,7 +633,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_c342f3a9cd-3-94705-503-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/beito-warm-gtx-2v-navygrey-navygrey",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/frost-fighter-warm-blackgrey-thermo-boot": {
 "audience": "kids",
@@ -681,7 +681,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1408_6aa7108572-3-94715-277-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/fleek-warm-gtx-1v-sl-blackcharcoal",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/equip-warm-wp-zip-blackgranite": {
 "audience": "kids",
@@ -729,7 +729,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1409_8be8a6e7b9-3-94720-9237-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/gore-tex-kids-shoes/fleek-warm-gtx-zip-pineolive",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/track-mid-wp-2v-plum": {
 "audience": "kids",
@@ -921,7 +921,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1383_3035fb7024-viking_26_camp_aw26_pdp_leglsy_1920x2442_11-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/espo-reflex-warm-gtx-boa-3-94100",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/splash-print-warm-royal-multi": {
 "audience": "kids",
@@ -1179,7 +1179,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1409_3f43511423-3-94720-202-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/fleek-warm-gtx-zip-blackblack",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/play-reflex-warm-gtx-2v-pinklight-pink": {
 "audience": "kids",
@@ -1215,7 +1215,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1384_b0f60a494b-3-94105-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/jack-warm-gtx-1v-black-black",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/kenza-x-viking-winter-pants-antiquerose": {
 "audience": "apparel",
@@ -1305,7 +1305,7 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_163e9cd3b9-3-94110-8-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/eagle-warm-gtx-1v-brown",
-"in_stock": false
+"in_stock": true
 },
 "https://vikingfootwear.com/p/fun-reflex-beanie-plum": {
 "audience": "apparel",
@@ -1359,6 +1359,12 @@
 "audience": "kids",
 "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2111_71bf8091e5-3-96360-2-a-square.jpg",
 "url": "https://vikingfootwear.com/en-DE/kids/footwear/winter-boots/snowcord-warm-wp-black",
+"in_stock": true
+},
+"https://vikingfootwear.com/p/seilas-heritage-rubber-boot-olive-eggshell": {
+"audience": "women",
+"image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1712_61c882fca9-1-56905-3793-a-square.jpg",
+"url": "https://vikingfootwear.com/en-DE/women/rubber-boots/seilas-heritage-rubber-boot-olive-eggshell",
 "in_stock": true
 }
 }

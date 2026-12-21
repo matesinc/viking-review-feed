@@ -1118,16 +1118,6 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -1228,12 +1218,22 @@
      "country": "Sweden"
     },
     {
-     "text": "Min son gillade stövlarna. De ser rejäla ut och är bekväma på fötterna.",
+     "text": "Köpte samma som förra året men i större storlek. Varit väldigt nöjda med dessa. Bra vinterskor! Lätt att ta på.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Eagle Warm GTX 1V",
-     "url": "vikingfootwear.com/p/eagle-warm-gtx-1v-brown",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_163e9cd3b9-3-94110-8-a-square.jpg",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_617b88d77a-viking_26_camp_aw26_pdp_leglsy_1920x2442_5-square.jpg",
+     "date": "10 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Bra passform, stor storlek.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Ultra Warm",
+     "url": "vikingfootwear.com/p/ultra-warm-yellow",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_6ede018daf-5-25100-13-a-square.jpg",
      "date": "10 Dec 2026",
      "country": "Sweden"
     }
@@ -1242,6 +1242,16 @@
   "women": {
    "headline": "What customers say about women’s footwear",
    "reviews": [
+    {
+     "text": "Feels like i am ready for zombie apocalypse",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC GTX BOA",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-gtx-boa-cement",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2104_7c7224123a-3-96200-73-a-square.jpg",
+     "date": "9 Dec 2026",
+     "country": "Sweden"
+    },
     {
      "text": "Känns väldigt rejäl och varm. Skön passform.",
      "rating": 5,
@@ -1508,16 +1518,6 @@
      "country": "Sweden"
     },
     {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -1586,22 +1586,22 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/740_0edd3a1e5e-5-75450-939-c-square.jpg",
      "date": "12 Dec 2026",
      "country": "Sweden"
+    },
+    {
+     "text": "Barnet är nöjd med skorna.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Snowcord Warm WP",
+     "url": "vikingfootwear.com/p/snowcord-warm-wp-brown",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2111_4129658ac9-3-96360-8-a-square.jpg",
+     "date": "11 Dec 2026",
+     "country": "Sweden"
     }
    ]
   },
   "all": {
    "headline": "What customers say",
    "reviews": [
-    {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
     {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
@@ -1711,6 +1711,16 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1664_00ab8a4ea9-3-95625-2-a_ispowinner-square.jpg",
      "date": "11 Dec 2026",
      "country": "Sweden"
+    },
+    {
+     "text": "Köpte samma som förra året men i större storlek. Varit väldigt nöjda med dessa. Bra vinterskor! Lätt att ta på.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_617b88d77a-viking_26_camp_aw26_pdp_leglsy_1920x2442_5-square.jpg",
+     "date": "10 Dec 2026",
+     "country": "Sweden"
     }
    ]
   }
@@ -1719,6 +1729,16 @@
   "kids": {
    "headline": "What customers say about kids’ footwear",
    "reviews": [
+    {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
     {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
@@ -1827,16 +1847,6 @@
      "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-2v-dark-pink",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_bf4645d7e9-viking_26_camp_aw26_pdp_leglsy_1920x2442_7-square.jpg",
      "date": "16 Sep 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Lækre produkter og hurtig levering.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Squad Warm WP 1V",
-     "url": "vikingfootwear.com/p/squad-warm-wp-1v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/907_995e317962-3-93615-2-a-square.jpg",
-     "date": "15 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -1960,6 +1970,16 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
+    {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -2067,16 +2087,6 @@
      "url": "vikingfootwear.com/p/stavern-urban-black-rubber-boot",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/348_69efab32a8-1-37070-2-a-square.jpg",
      "date": "5 Oct 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Flotte og god kvalitet. Hurtig forsendelse",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Track Warm WP 2V",
-     "url": "vikingfootwear.com/p/track-warm-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
-     "date": "30 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -2085,6 +2095,16 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
+    {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -2192,16 +2212,6 @@
      "url": "vikingfootwear.com/p/stavern-urban-black-rubber-boot",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/348_69efab32a8-1-37070-2-a-square.jpg",
      "date": "5 Oct 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Flotte og god kvalitet. Hurtig forsendelse",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Track Warm WP 2V",
-     "url": "vikingfootwear.com/p/track-warm-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
-     "date": "30 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -2744,16 +2754,6 @@
      "country": "Germany"
     },
     {
-     "text": "Die Schuhe sind warm und wasserdicht.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "4 Dec 2026",
-     "country": "Germany"
-    },
-    {
      "text": "Super warm und perfekt für kalte, nasse Tage!",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -2781,6 +2781,16 @@
      "url": "vikingfootwear.com/p/eagle-warm-gtx-1v-black-black",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_29a12328f4-3-94110-2-a-square.jpg",
      "date": "26 Nov 2026",
+     "country": "Germany"
+    },
+    {
+     "text": "Mein Sohn ist super zufrieden,",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "11 Nov 2026",
      "country": "Germany"
     }
    ]
@@ -3256,6 +3266,16 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
+    {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -3363,16 +3383,6 @@
      "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-2v-dark-pink",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1650_bf4645d7e9-viking_26_camp_aw26_pdp_leglsy_1920x2442_7-square.jpg",
      "date": "16 Sep 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Lækre produkter og hurtig levering.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Squad Warm WP 1V",
-     "url": "vikingfootwear.com/p/squad-warm-wp-1v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/907_995e317962-3-93615-2-a-square.jpg",
-     "date": "15 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -3496,6 +3506,16 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
+    {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -3603,16 +3623,6 @@
      "url": "vikingfootwear.com/p/stavern-urban-black-rubber-boot",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/348_69efab32a8-1-37070-2-a-square.jpg",
      "date": "5 Oct 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Flotte og god kvalitet. Hurtig forsendelse",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Track Warm WP 2V",
-     "url": "vikingfootwear.com/p/track-warm-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
-     "date": "30 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -3621,6 +3631,16 @@
    "headline": "What customers say",
    "reviews": [
     {
+     "text": "Dem forventer jeg stor glæde af i mange år!",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "21 Dec 2026",
+     "country": "Denmark"
+    },
+    {
      "text": "Meget godt, passer perfekt",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -3728,16 +3748,6 @@
      "url": "vikingfootwear.com/p/stavern-urban-black-rubber-boot",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/348_69efab32a8-1-37070-2-a-square.jpg",
      "date": "5 Oct 2026",
-     "country": "Denmark"
-    },
-    {
-     "text": "Flotte og god kvalitet. Hurtig forsendelse",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Track Warm WP 2V",
-     "url": "vikingfootwear.com/p/track-warm-wp-2v-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1663_2161a14940-3-95615-2-a-square.jpg",
-     "date": "30 Sep 2026",
      "country": "Denmark"
     }
    ]
@@ -3828,16 +3838,6 @@
      "country": "Germany"
     },
     {
-     "text": "Die Schuhe sind warm und wasserdicht.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "4 Dec 2026",
-     "country": "Germany"
-    },
-    {
      "text": "Super warm und perfekt für kalte, nasse Tage!",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -3865,6 +3865,16 @@
      "url": "vikingfootwear.com/p/eagle-warm-gtx-1v-black-black",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_29a12328f4-3-94110-2-a-square.jpg",
      "date": "26 Nov 2026",
+     "country": "Germany"
+    },
+    {
+     "text": "Mein Sohn ist super zufrieden,",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "11 Nov 2026",
      "country": "Germany"
     }
    ]
@@ -4340,16 +4350,6 @@
    "headline": "What customers say about kids’ footwear",
    "reviews": [
     {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -4450,12 +4450,22 @@
      "country": "Sweden"
     },
     {
-     "text": "Min son gillade stövlarna. De ser rejäla ut och är bekväma på fötterna.",
+     "text": "Köpte samma som förra året men i större storlek. Varit väldigt nöjda med dessa. Bra vinterskor! Lätt att ta på.",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Eagle Warm GTX 1V",
-     "url": "vikingfootwear.com/p/eagle-warm-gtx-1v-brown",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_163e9cd3b9-3-94110-8-a-square.jpg",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_617b88d77a-viking_26_camp_aw26_pdp_leglsy_1920x2442_5-square.jpg",
+     "date": "10 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Bra passform, stor storlek.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Ultra Warm",
+     "url": "vikingfootwear.com/p/ultra-warm-yellow",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/735_6ede018daf-5-25100-13-a-square.jpg",
      "date": "10 Dec 2026",
      "country": "Sweden"
     }
@@ -4464,6 +4474,16 @@
   "women": {
    "headline": "What customers say about women’s footwear",
    "reviews": [
+    {
+     "text": "Feels like i am ready for zombie apocalypse",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC GTX BOA",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-gtx-boa-cement",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2104_7c7224123a-3-96200-73-a-square.jpg",
+     "date": "9 Dec 2026",
+     "country": "Sweden"
+    },
     {
      "text": "Känns väldigt rejäl och varm. Skön passform.",
      "rating": 5,
@@ -4730,16 +4750,6 @@
      "country": "Sweden"
     },
     {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
-    {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -4808,22 +4818,22 @@
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/740_0edd3a1e5e-5-75450-939-c-square.jpg",
      "date": "12 Dec 2026",
      "country": "Sweden"
+    },
+    {
+     "text": "Barnet är nöjd med skorna.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Snowcord Warm WP",
+     "url": "vikingfootwear.com/p/snowcord-warm-wp-brown",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/2111_4129658ac9-3-96360-8-a-square.jpg",
+     "date": "11 Dec 2026",
+     "country": "Sweden"
     }
    ]
   },
   "all": {
    "headline": "What customers say",
    "reviews": [
-    {
-     "text": "En bra och stabil vinterkänga.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "19 Dec 2026",
-     "country": "Sweden"
-    },
     {
      "text": "Bra storlek även för bredare fötter",
      "rating": 5,
@@ -4932,6 +4942,16 @@
      "url": "vikingfootwear.com/p/constrictor-warm-sc-gtx-black",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1664_00ab8a4ea9-3-95625-2-a_ispowinner-square.jpg",
      "date": "11 Dec 2026",
+     "country": "Sweden"
+    },
+    {
+     "text": "Köpte samma som förra året men i större storlek. Varit väldigt nöjda med dessa. Bra vinterskor! Lätt att ta på.",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-black",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_617b88d77a-viking_26_camp_aw26_pdp_leglsy_1920x2442_5-square.jpg",
+     "date": "10 Dec 2026",
      "country": "Sweden"
     }
    ]
@@ -6526,16 +6546,6 @@
      "country": "Germany"
     },
     {
-     "text": "Die Schuhe sind warm und wasserdicht.",
-     "rating": 5,
-     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
-     "product": "Beito Warm GTX 2V",
-     "url": "vikingfootwear.com/p/beito-warm-gtx-2v-black-black",
-     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1406_2cd3ba942b-3-94705-2-a-square.jpg",
-     "date": "4 Dec 2026",
-     "country": "Germany"
-    },
-    {
      "text": "Super warm und perfekt für kalte, nasse Tage!",
      "rating": 5,
      "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
@@ -6563,6 +6573,16 @@
      "url": "vikingfootwear.com/p/eagle-warm-gtx-1v-black-black",
      "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1385_29a12328f4-3-94110-2-a-square.jpg",
      "date": "26 Nov 2026",
+     "country": "Germany"
+    },
+    {
+     "text": "Mein Sohn ist super zufrieden,",
+     "rating": 5,
+     "stars": "https://nvfevo.stripocdn.email/content/guids/CABINET_545cd1214b29809dc55d578dc752da037182cb01a24a1c8b3c22d892c525b059/images/5.png",
+     "product": "Constrictor Warm SC WP 1V SL",
+     "url": "vikingfootwear.com/p/constrictor-warm-sc-wp-1v-sl-olive",
+     "image": "https://vikingfootwear.centracdn.net/client/dynamic/images/1653_dcd3c8d2f8-3-95115-37-a-square.jpg",
+     "date": "11 Nov 2026",
      "country": "Germany"
     }
    ]
